@@ -792,7 +792,25 @@ get_sudo () {
   [[ -x /usr/bin/sudo ]] && ! /usr/bin/sudo -n -v 2>/dev/null
   SUDO_INVALIDATE_ON_EXIT=$?
 
-  printf "%s" "$1" | sudo -S -l mkdir >/dev/null 2>&1 
+  printf "%s" "$1" | sudo -S -l mkdir >/dev/null 2>&1
+
+  keep_sudo_alive
+}
+
+keep_sudo_alive () {
+  # Refresh the sudo timestamp every 60 seconds so it does not time out
+  # while the user is working through instructions. The loop stops on its
+  # own once this script exits.
+  [[ -n "${SUDO_KEEPALIVE_STARTED-}" ]] && return
+  SUDO_KEEPALIVE_STARTED=1
+
+  local script_pid=$$
+  {
+    while kill -0 $script_pid 2>/dev/null; do
+      /usr/bin/sudo -n -v
+      sleep 60
+    done
+  } >/dev/null 2>&1 &!
 }
 
 hide_account () {

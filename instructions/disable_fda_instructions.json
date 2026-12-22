@@ -33,8 +33,8 @@
         {
           "type": "list",
           "items": [
-            { "type": "text", "text": "Click \"Later\" in the dialog shown." },
-            { "type": "image", "path": "images/click-later-button.png", "scale": 0.75 }
+            { "type": "text", "text": "Click \"Later\" in the dialog shown. On macOS 27 and later, click \"Quit Later\"." },
+            { "type": "images", "paths": ["images/click-later-button.png","images/still-has-fda-click-quit-later.png"], "scale": 0.75 }
           ]
         },
         { "type": "text", "text": "Click OK below after disabling Terminal." }

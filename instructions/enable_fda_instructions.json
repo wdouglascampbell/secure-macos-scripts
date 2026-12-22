@@ -27,8 +27,29 @@
         {
           "type": "list",
           "items": [
-            { "type": "text", "text": "Click \"Later\" in the dialog shown." },
-            { "type": "image", "path": "images/click-later-button.png", "scale": 0.75 }
+            { "type": "text", "text": "If a window asks you to choose folders for “Terminal”, click “Bypass System Protections”." },
+            { "type": "image", "path": "images/choose-folders-click-bypass-system-protections.png", "scale": 0.5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "If a window says “Your Mac will not be able to protect your data”, click each of the three “OK” buttons, then click “Turn On Full Disk Access”." },
+            { "type": "image", "path": "images/fda-warning-click-ok-buttons-then-turn-on.png", "scale": 0.5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "If asked for your password again, enter it and click “Modify Settings”." },
+            { "type": "image", "path": "images/authenticate-bypass-system-protections.png", "scale": 0.6 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "Click \"Later\" in the dialog shown. On macOS 27 and later, click \"Quit Later\"." },
+            { "type": "images", "paths": ["images/click-later-button.png","images/quit-and-reopen-click-quit-later.png"], "scale": 0.75 }
           ]
         }
       ],
@@ -74,15 +95,37 @@
         {
           "type": "list",
           "items": [
-            { "type": "text", "text": "Click “Open”." },
-            { "type": "image", "path": "images/file-open-dialog-select-terminal-and-open.png" }
+            { "type": "text", "text": "Click “Open”. On macOS 27 and later, this button is called “Add”." },
+            { "type": "image", "path": "images/file-open-dialog-select-terminal-and-open.png" },
+            { "type": "image", "path": "images/file-open-dialog-select-terminal-and-add.png", "scale": 0.5 }
           ]
         },
         {
           "type": "list",
           "items": [
-            { "type": "text", "text": "Click \"Later\" in the dialog shown." },
-            { "type": "image", "path": "images/click-later-button.png", "scale": 0.75 }
+            { "type": "text", "text": "If a window asks you to choose folders for “Terminal”, click “Bypass System Protections”." },
+            { "type": "image", "path": "images/choose-folders-click-bypass-system-protections.png", "scale": 0.5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "If a window says “Your Mac will not be able to protect your data”, click each of the three “OK” buttons, then click “Turn On Full Disk Access”." },
+            { "type": "image", "path": "images/fda-warning-click-ok-buttons-then-turn-on.png", "scale": 0.5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "If asked for your password, enter it and click “Modify Settings”." },
+            { "type": "image", "path": "images/authenticate-bypass-system-protections.png", "scale": 0.6 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            { "type": "text", "text": "Click \"Later\" in the dialog shown. On macOS 27 and later, click \"Quit Later\"." },
+            { "type": "images", "paths": ["images/click-later-button.png","images/quit-and-reopen-click-quit-later.png"], "scale": 0.75 }
           ]
         }
       ],
