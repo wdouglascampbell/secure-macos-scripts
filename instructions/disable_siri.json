@@ -20,7 +20,7 @@
         {
           "type": "list",
           "items": [
-            { "type": "text", "text": "Move the slider for \"Siri\" to the off position." },
+            { "type": "text", "text": "Move the slider for \"Siri\" to the off position. If you see a \"Turn On Siri\" button instead, Siri is already off and there is nothing to change." },
             { "type": "image", "path": "images/disable-siri.png" }
           ]
         }
