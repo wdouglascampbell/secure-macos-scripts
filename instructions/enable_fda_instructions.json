@@ -91,6 +91,7 @@
     "initialQuestion": {
       "title": "Is Terminal listed in Full Disk Access?",
       "items": [
+        { "type": "text", "text": "If System Settings is showing the Privacy & Security page instead of the Full Disk Access list, scroll down and click “Full Disk Access” first." },
         { "type": "image", "path": "images/Terminal-item-in-Full-Disk-Access-list--circled.png" }
       ],
       "buttons": [
